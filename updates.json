@@ -1,20 +1,20 @@
 [
   {
-    "tag_name": "v0.4.7-desktop.20261221",
+    "tag_name": "v0.4.8-desktop.20261221",
     "prerelease": true,
     "draft": false,
     "assets": [
       {
-        "name": "Shiyu-0.4.7-23-macOS-AppleSilicon.dmg",
+        "name": "Shiyu-0.4.8-24-macOS-AppleSilicon.dmg",
         "state": "uploaded",
-        "size": 6228021,
-        "digest": "sha256:4d97e894602a51d29ca003f370bed8a576cc3afad6eef4987ddeb8296121393f"
+        "size": 6260735,
+        "digest": "sha256:f03ee704a47f4fd25603b78bc5330cfa2951c028026f16732ca98ab6f89f5069"
       },
       {
-        "name": "Shiyu-Windows-0.4.7-x64.zip",
+        "name": "Shiyu-Windows-0.4.8-x64.zip",
         "state": "uploaded",
-        "size": 78371251,
-        "digest": "sha256:7f7fcf86e790bd985b57c9b584332e7db0ff83469ea8738f322253b88ad65c57"
+        "size": 78377308,
+        "digest": "sha256:d0976a9407fc9f44de5d4ed6937006b6934a079c07db2553a608bb9154f11cf2"
       }
     ]
   }
